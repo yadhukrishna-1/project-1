@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project-24</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- copyed from bootstrap for Utilities-->
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!--used for Bootstrap icons-->
+
+  <link rel="stylesheet" href="Project.css"> <!-- link the CSS file -->
+</head>
+
+<body>
+  <!-- hero start -->
+  <header class="hero-section">
+
+    <!-- Nav bar start -->
+    <nav class="navbar navbar-expand-lg navbar-light py-3" id="navbar">
+      <div class="container-fluid">
+        <a href="#" class="navbar-brand d-flex align-items-center gap-2">
+          <img src="files/LOGO-BLUE.png" alt="LOGO" class="logo-img">
+          <span class="logo-text">BUILD-ORA .</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+          <ul class="navbar-nav d-flex text-end gap-5 m-3">
+            <li class="nav-item"><a class="nav-linkk " href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-linkk " href="#first-id">About</a></li>
+            <li class="nav-item"><a class="nav-linkk " href="#second-id">Services</a></li>
+            <li class="nav-item"><a class="nav-linkk " href="#PORTFOLIO">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-linkk " href="#third-id">Team</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-linkk dropdown-toggle " href="#" id="navbarDropdownMenuLink" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Dropdown
+              </a>
+              <br>
+              <ul class="dropdown-menu p-0" aria-labelledby="navbarDropdownMenuLink">
+                <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Nav bar end -->
+
+    <!-- main view port start -->
+    <div class="hero-content container-fluid">
+      <div>
+        <div>
+          <h1 class="header-head">PLAN. LAUNCH. GROW.</h1>
+          <p class="header-para">We are a team of talented designers making websites for you</p>
+        </div>
+        <div class="hero-buttons d-flex align-items-center">
+          <a class="btn primary px-3" href="#first-id">GET STARTED</a>
+          <a href="https://youtu.be/D0UnqGm_miA?si=FTbx339mwbNoIYjx" style="text-decoration: none;">
+            <button class="btn secondary"><span class="spl-1">▶</span> Watch Video</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+  <!-- hero end -->
+
+  <!--content-1 -->
+  <div class="container-lg px-sm-5 mb-5" id="first-id"> <!-- why i can't use the lg:container -->
+    <div class="div-1 row mt-5 gx-5 ">
+      <div class="col-12 col-md-6 jstfy">
+        <h3 class="header-1">Where Code Meets Vision</h3>
+
+        <img class="img img-space" src="files/img-2.jpg" alt="img-1" width="100%">
+
+        <p class="mt-4 para">We design, develop, and deploy digital solutions that grow your business.
+          At BUILD-ORA, we bridge the gap between your ideas and the digital world. Our team of expert developers,
+          designers,
+          and strategists crafts high-performance websites and web applications tailored to your unique goals—whether
+          you’re a
+          startup, SME, or enterprise.</p>
+
+        <h6 class="header-1">Why Partner With Us?</h6>
+        <ul class="list-2 para">
+          <li>Custom-Built Solutions: No templates. Every project is coded from scratch for scalability and speed.</li>
+          <li>User-Centric Design: Interfaces that captivate and convert, backed by UX/UI best practices.</li>
+          <li>Full-Cycle Development: From concept to launch (and beyond), we handle it all.</li>
+          <li>Transparent Process: Agile workflows with regular updates—no surprises.</li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-6 mt-2 jstfy">
+        <p class="mt-5 para">At BUILD-ORA, we've perfected a streamlined workflow that ensures your digital project's
+          success
+          from conception to long-term growth. Our process begins with Discovery, where we conduct in-depth
+          consultations to
+          fully grasp your business objectives, challenges, and vision while thoroughly evaluating your existing digital
+          assets.
+          This crucial first step allows us to identify opportunities and craft solutions tailored specifically to your
+          needs.
+        </p>
+
+        <h6 class="header-1">How It Works:</h6>
+        <ul class="list-2 para">
+          <li>Discover: We listen to your needs and audit your current digital presence.</li>
+          <li>Plan: A tailored roadmap with timelines, tech stack, and milestones.</li>
+          <li>Build: Development + design in iterative sprints (you’re involved at every step).</li>
+          <li>Launch & Grow: Post-deployment support and analytics-driven refinements.</li>
+        </ul>
+
+        <div class="position-relative">
+          <img class="img" src="files/img-1.jpg" alt="img">
+          <!-- <button><span class="spl-2  position-absolute top-50 start-50">▶</span></button> -->
+          <a href="https://youtu.be/D0UnqGm_miA?si=FTbx339mwbNoIYjx">
+            <div class="video-button">
+              <div class="play-icon"></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- content-2 -->
+  <div class=" content-2-container py-5 ">
+    <div class="container-lg px-sm-5">
+      <div class="row gy-4 ">
+
+        <div class="col-12 col-md-6 col-lg-3 d-flex align-items-center ">
+          <div class="py-4 bg-white container-fluid img-bg-1 status-bar">
+            <span>
+              <h1 class="m-0">232</h1>
+              <p class="m-0">Happy Clients</p>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 d-flex align-items-center ">
+          <div class="py-4  bg-white container-fluid img-bg-2 status-bar">
+            <span>
+              <h1 class="m-0">521</h1>
+              <p class="m-0">Projects</p>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 d-flex align-items-center ">
+          <div class="py-4  bg-white container-fluid img-bg-3 status-bar">
+            <span>
+              <h1 class="m-0">1463</h1>
+              <p class="m-0">Hours Of Support</p>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 d-flex align-items-center">
+          <div class="py-4 bg-white container-fluid img-bg-4 status-bar">
+            <span">
+              <h1 class="m-0">15</h1>
+              <p class="m-0">Hard Workers</p></span>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </div>
+
+  <!-- content-3 -->
+  <div class="container-lg px-sm-5 py-lg-3" >
+
+    <div class="section-wrapper pb-3 ps-2"> <!-- Padding Bottom -->
+      <div class="main-heading mt-5">
+        <h2>Recent</h2>
+        <span class="line"></span>
+      </div>
+      <h2><strong>WORK</strong></h2>
+    </div>
+
+
+
+    <div class="row gy-5 mb-3 ">
+
+      <div class="col-12 col-lg-4 col-md-6">
+        <div class="custom-card-container">
+          <div class="card card-hover border-0 mb-5">
+
+            <img src="files/work-1.jpg" class="card-img-top" alt="Card Image">
+
+            <div class="card-body card-body-custom">
+
+              <div class="circle-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/60/60995.png" alt="Icon" width="40">
+              </div>
+
+              <h5 class="card-title fw-bolder fs-1 text-black mt-5">levi's</h5>
+              <p class="card-text text-muted ">
+                "Levi's launched a sleek, user-friendly website to showcase
+                its denim collection and enhance online shopping."
+              </p>
+              <!-- <a href="added-tab.html" class="stretched-link text-decoration-none"></a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-4 col-md-6">
+        <div class="custom-card-container">
+          <div class="card card-hover border-0 mb-5">
+
+            <img src="files/work-2.jpg" class="card-img-top" alt="Card Image">
+
+            <div class="card-body card-body-custom">
+
+              <div class="circle-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/60/60995.png" alt="Icon" width="40">
+              </div>
+
+              <h5 class="card-title fw-bold text-dark mt-5">redBus</h5>
+              <p class="card-text text-muted">
+                "RedBus offers a user-friendly website for seamless bus ticket bookings, real-time tracking, and secure
+                payments across
+                India."
+              </p>
+              <!-- <a href="added-tab.html" class="stretched-link text-decoration-none"></a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-4 col-md-6">
+        <div class="custom-card-container">
+          <div class="card card-hover border-0 mb-5">
+
+            <img src="files/work-3.jpg" class="card-img-top" alt="Card Image">
+
+            <div class="card-body card-body-custom">
+
+              <div class="circle-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/60/60995.png" alt="Icon" width="40">
+              </div>
+
+              <h5 class="card-title fw-bold text-dark mt-5">Agoda</h5>
+              <p class="card-text text-muted">
+                "Agoda’s website provides a fast, easy-to-use platform for booking hotels, flights, and travel
+                experiences worldwide
+                with exclusive deals."
+              </p>
+              <!-- <a href="added-tab.html" class="stretched-link text-decoration-none"></a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- content-4 -->
+  <div class="content-2-container pb-5">
+    <div class="container-lg px-sm-5 py-1">
+      <div class="section-wrapper pb-3 "> <!-- Padding Bottom -->
+        <div class="main-heading mt-5">
+          <h2>Our</h2>
+          <span class="line"></span>
+        </div>
+        <h2><strong>PARTNER</strong></h2>
+      </div>
+
+      <div class="row gy-4  gx-4">
+        <div class="col-6 col-md-3 col-lg-2 image-container">
+          <img src="https://themewagon.github.io/Dewi/assets/img/clients/client-1.png" alt="img" class="img-2">
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 image-container">
+          <img src="https://themewagon.github.io/Dewi/assets/img/clients/client-2.png" alt="img" class="img-2">
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 image-container">
+          <img src="https://themewagon.github.io/Dewi/assets/img/clients/client-3.png" alt="img" class="img-2">
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 image-container">
+          <img src="https://themewagon.github.io/Dewi/assets/img/clients/client-4.png" alt="img" class="img-2">
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 image-container">
+          <img src="https://themewagon.github.io/Dewi/assets/img/clients/client-5.png" alt="img" class="img-2">
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 image-container">
+          <img src="https://themewagon.github.io/Dewi/assets/img/clients/client-6.png" alt="img" class="img-2">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- content-5 -->
+  <div class="container-lg px-sm-5 py-lg-3 mt-4" id="PORTFOLIO">
+    <div class="section-wrapper pb-3 ps-2"> <!-- Padding Bottom -->
+      <div class="main-heading mt-5">
+        <h2>Portfolio</h2>
+        <span class="line"></span>
+      </div>
+      <h2><strong>CHECK OUR PORTFOLIO</strong></h2>
+    </div>
+    <!-------------------- Row with 4 Columns -->
+    <div class="row equal-height text-center mb-4 gy-4">
+      <div class="col-md-3 col-6 h-sm-50">
+        <div class="clickable-box active-box w-100" onclick="showContent(1, this)">
+          <h5>Skyline Residential Towers</h5>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="clickable-box w-100" onclick="showContent(2, this)">
+          <h5>Harbor Bridge Expansion</h5>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="clickable-box w-100" onclick="showContent(3, this)">
+          <h5>Verde Office Complex</h5>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="clickable-box w-100" onclick="showContent(4, this)">
+          <h5>Coral Island Resort</h5>
+        </div>
+      </div>
+    </div>
+    <!--------------------- Content Area -->
+    <div id="content-1">
+      <div class="row">
+        <div class="col-12 col-lg-6">
+          <img src="files/Portfolio-1.jpg" alt="img" class="img-1 mt-4">
+        </div>
+        <div class="col-12 col-lg-6 jstfy">
+          <h3 class="header-1 mt-3">Luxury High-Rise Development | Dubai, UAE</h3>
+
+          <p class="para">Delivered: Q3 2023
+            Award-winning twin towers featuring cutting-edge sustainable design. This project redefined urban living
+            with:</p>
+
+          <ul class="list-2 para">
+            <li>45 floors of premium residences and sky gardens.</li>
+            <li>AI-driven energy management reducing consumption by 40%.</li>
+            <li>Infinity pool with panoramic city views.</li>
+            <li>6-star resident amenities (spa, co-working, concierge).</li>
+          </ul>
+
+          <p class="para-2">"The towers blend opulence with sustainability, setting new standards in modern
+            architecture."</p>
+
+        </div>
+      </div>
+    </div>
+
+    <div id="content-2" class="d-none">
+      <div class="row">
+        <div class="col-12 col-lg-6">
+
+          <img src="files/Portfolio-2.jpg" alt="img" class="img-1 mt-3">
+        </div>
+        <div class="col-12 col-lg-6 jstfy">
+          <h3 class="header-1 mt-3">Infrastructure Megaproject | Sydney, Australia</h3>
+          <p class="para">
+            Completion: 2025 (Phase 2 Ongoing)
+            Critical transportation upgrade doubling capacity while preserving marine ecosystems.</p>
+
+          <p class="para-2">Featured in World Engineering Journal as "Project of the Year 2024."</p>
+
+          <ul class="list-2 para">
+            <li>Seismic-resistant cable-stayed design.</li>
+            <li>Dedicated smart lanes for autonomous vehicles.</li>
+            <li>Underwater noise mitigation protecting local wildlife.</li>
+            <li>Solar-paneled walkways (under construction).</li>
+          </ul>
+
+        </div>
+      </div>
+    </div>
+
+    <div id="content-3" class="d-none">
+      <div class="row">
+        <div class="col-12 col-lg-6">
+
+          <img src="files/Portfolio-3.jpg" alt="img" class="img-1 mt-3">
+        </div>
+        <div class="col-12 col-lg-6 jstfy">
+          <h3 class="header-1 mt-3">Net-Zero Commercial Space | Berlin, Germany</h3>
+
+          <p class="para">Completed: 2022
+            Europe’s first carbon-positive office hub:</p>
+
+          <ul class="list-2 para">
+            <li>Living walls covering 60% of exterior.</li>
+            <li>Geothermal heating/cooling system.</li>
+            <li>Waste-to-energy conversion plant on-site.</li>
+            <li>Bike-to-work incentives with 500+ cyclist slots.</li>
+          </ul>
+
+          <p class="para-2">100% occupancy since launch, reducing tenants’ operational costs by 35%..</p>
+
+        </div>
+      </div>
+    </div>
+
+    <div id="content-4" class="d-none">
+      <div class="row">
+        <div class="col-12 col-lg-6">
+
+          <img src="files/Portfolio-4.jpg" alt="img" class="img-1 mt-3">
+        </div>
+        <div class="col-12 col-lg-6 jstfy">
+          <h3 class="header-1 mt-3">Eco-Tourism Destination | Maldives</h3>
+
+          <p class="para">Planned: 2026 Groundbreaking
+            Luxury meets conservation in this visionary private-island development:</p>
+
+
+          <ul class="list-2 para">
+            <li>3D-printed villas using local recycled materials.</li>
+            <li>Artificial reef regeneration program.</li>
+            <li>Desalination plant powered by tidal energy.</li>
+            <li>Zero single-use plastics policy.</li>
+
+          </ul>
+
+          <p class="para-2">Pre-certified LEED Platinum & EarthCheck Gold.</p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- content-6-->
+  <div class="team-section " id="second-id">
+    <div class="container-lg px-sm-5 py-1">
+      <div class="section-wrapper pb-3"> <!-- Padding Bottom -->
+        <div class="main-heading mt-5">
+          <h2>Services</h2>
+          <span class="line"></span>
+        </div>
+        <h2><strong>CHECK OUR SERVICES</strong></h2>
+      </div>
+
+
+      <div class="row gy-4 gx-4 mt-2  mb-5">
+
+        <div class="col-12 col-sm-6">
+          <div class="bg-white py-4 px-4 h-100 hover-effect jstfy">
+            <a href="added-tab.html" class="text-decoration-none">
+              <h3 class="header-1">Domain Purchasing Service</h3>
+              <p class="para m-0">
+                "BUILD-ORA’s Domain Purchasing service secures the perfect web address for your construction brand,
+                ensuring
+                credibility and easy client access. We handle registration, branding, and seamless integration so you
+                can focus on
+                building."
+              </p>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6">
+          <div class="bg-white py-4 px-4 h-100 hover-effect jstfy">
+            <a href="added-tab.html" class="text-decoration-none">
+              <h3 class="header-1">Server space</h3>
+              <p class="para m-0">
+                "BUILD-ORA offers secure, high-performance server space tailored for construction firms, ensuring fast,
+                reliable access to project data and tools. Our scalable solutions grow with your business, providing
+                24/7 uptime and robust data protection."
+              </p>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6">
+          <div class="bg-white py-4 px-4 h-100 hover-effect jstfy">
+            <a href="added-tab.html" class="text-decoration-none">
+              <h3 class="header-1">Maintenance </h3>
+              <p class="para m-0">
+                "BUILD-ORA provides comprehensive maintenance services to keep your construction projects running
+                smoothly, from
+                routine system checks to emergency repairs. Our proactive approach minimizes downtime and ensures
+                long-term
+                performance and reliability."
+              </p>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6">
+          <div class="bg-white py-4 px-4 h-100 hover-effect jstfy">
+            <a href="added-tab.html" class="text-decoration-none">
+              <h3 class="header-1">Renewal</h3>
+              <p class="para m-0">
+                "BUILD-ORA simplifies renewal management for your construction projects, ensuring seamless updates for
+                domains,
+                hosting, and software licenses. Our automated alerts and expert support keep your operations
+                uninterrupted and always
+                up-to-date."
+              </p>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6">
+          <div class="bg-white py-4 px-4 h-100 hover-effect jstfy">
+            <a href="added-tab.html" class="text-decoration-none">
+              <h3 class="header-1">Webmail service</h3>
+              <p class="para m-0">
+                "BUILD-ORA’s professional webmail service keeps your construction business connected with secure,
+                ad-free @yourdomain
+                email—accessible from any device. Enjoy enterprise-grade spam filtering, 99.9% uptime, and seamless
+                integration with
+                your website and tools."
+              </p>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6">
+          <div class="bg-white py-4 px-4 h-100 hover-effect jstfy">
+            <a href="added-tab.html" class="text-decoration-none">
+              <h3 class="header-1">Expand Site service</h3>
+              <p class="para m-0">
+                "BUILD-ORA’s Expand Site service grows your digital footprint effortlessly—adding new pages, languages,
+                or features
+                without downtime. We scale your construction website as your portfolio grows, ensuring seamless
+                performance and user
+                experience."
+              </p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- content-7 -->
+  <div id="testimonialCarousel" class="carousel slide carousel-bg" data-bs-ride="carousel" data-bs-interval="3000"
+    data-bs-keyboard="true">
+    <div class="overlay"></div>
+
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="testimonial text-white">
+          <img src="files/test-user.jpg" alt="Jena Karlis">
+          <h5>Mark T</h5>
+          <p class="role">DevOps Engineer at CloudScale Inc.</p>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p>
+            <i class="bi bi-quote quote-start"></i>
+            "Build-Ora has simplified our CI/CD process like no other tool. Its intelligent caching and parallel task
+            execution cut
+            our deployment cycles in half. The best part? The seamless integration with our existing stack—no extra
+            plugins or
+            complex setups needed. Our team has saved over 20 hours per week thanks to Build-Ora’s efficiency. If you’re
+            serious
+            about optimizing builds, this is the tool you need."
+            <i class="bi bi-quote quote-end"></i>
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="testimonial text-white">
+          <img src="https://themewagon.github.io/Dewi/assets/img/testimonials/testimonials-3.jpg" alt="John Larson">
+          <h5>Sarah K</h5>
+          <p class="role">Lead Developer at TechNova Solutions</p>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p>
+            <i class="bi bi-quote quote-start"></i>
+            "Before using Build-Ora, our team struggled with slow build times and inconsistent environments, which
+            caused delays in
+            deployment. But after integrating Build-Ora into our pipeline, we saw a 40% reduction in build times and
+            near-zero
+            configuration mismatches. The automated dependency management and real-time monitoring have been
+            game-changers. Now, we
+            can focus on writing code instead of fixing build issues. Highly recommended!"
+            <i class="bi bi-quote quote-end"></i>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Indicators -->
+    <!-- Indicators aren't visible -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"
+        aria-current="true">C</button>
+      <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1">B</button>
+    </div>
+  </div>
+
+  <!-- content-8 -->
+  <section class="team-section " id="third-id">
+    <div class="container-lg px-sm-5 py-lg-3">
+      <div class="section-wrapper pb-3 ps-2"> <!-- Padding Bottom -->
+        <div class="main-heading mt-5">
+          <h2>TEAM</h2>
+          <span class="line"></span>
+        </div>
+        <h2><strong>CHECK OUR TEAM</strong></h2>
+      </div>
+
+      <!-- <div class="row mt-4"> -->
+      <div class="container mt-4">
+        <div class="row">
+          <!-- Team Member 1 -->
+          <div class="col-md-4">
+            <div class="card team-member">
+              <img src="files/Team-1.jpg" class="img-fluid"
+                alt="Walter White">
+              <div class="card-body pop-out ">
+                <h5 class="card-title mb-2">Walter White</h5>
+                <div class="custom-line"></div>
+                <div class="member-info d-flex justify-content-between align-items-center">
+                  <span class="role">Chief Executive Officer</span>
+                  <div class="social">
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="col-md-4">
+            <div class="card team-member">
+              <img src="files/Team-2.jpg" class="img-fluid"
+                alt="Sarah Jhonson">
+              <div class="card-body pop-out">
+                <h5 class="card-title mb-2">Sarah Jhonson</h5>
+                <div class="custom-line"></div>
+                <div class="member-info d-flex justify-content-between align-items-center">
+                  <span class="role">Team Leader</span>
+                  <div class="social">
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Team Member 3 -->
+          <div class="col-md-4">
+            <div class="card team-member">
+              <img src="files/Team-3.jpg" class="img-fluid"
+                alt="William Anderson">
+              <div class="card-body pop-out">
+                <h5 class="card-title mb-2">William Anderson</h5>
+                <div class="custom-line"></div>
+                <div class="member-info d-flex justify-content-between align-items-center">
+                  <span class="role">Developer</span>
+                  <div class="social">
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- last-1 -->
+  <section class="container-lg px-sm-5 py-lg-3 bg-white">
+    <div class="container">
+      <div class="section-wrapper pb-3 ps-2"> <!-- Padding Bottom -->
+        <div class="main-heading mt-5">
+          <h2>CONTACT</h2>
+          <span class="line"></span>
+        </div>
+        <h2><strong>Let it follow his needs</strong></h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- last-2 -->
+  <!-- Contact Section -->
+  <section class="container-lg px-sm-5 py-lg-3 bg-white">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-6">
+          <div class="row gy-4">
+
+            <div class="col-lg-12">
+              <div
+                class="info-item d-flex flex-column justify-content-center align-items-center shadow-sm border border-light-subtle p-4 bg-white position-relative"
+                style="z-index: 1;">
+                <div class="icon-circle">
+                  <i class="bi bi-geo-alt fs-2 text-info"></i>
+                </div>
+                <h3 class="mt-3">Address</h3>
+                <p>4th Floor Oberon Mall, Edappally, Kochi, Kerala 682024, India</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div
+                class="info-item d-flex flex-column justify-content-center align-items-center shadow-sm border border-light-subtle p-4 bg-white position-relative"
+                style="z-index: 1;">
+                <div class="icon-circle">
+                  <i class="bi bi-telephone fs-2 text-info"></i>
+                </div>
+                <h3 class="mt-3">Call Us</h3>
+                <p>+91 9446579836</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div
+                class="info-item d-flex flex-column justify-content-center align-items-center shadow-sm border border-light-subtle p-4 bg-white position-relative"
+                style="z-index: 1;">
+                <div class="icon-circle">
+                  <i class="bi bi-envelope fs-2 text-info"></i>
+                </div>
+                <h3 class="mt-3">Email Us</h3>
+                <p>info@example.com</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-6 d-flex">
+          <form action="forms/contact.php" method="post"
+            class="php-email-form shadow-sm border p-4 bg-white border-light-subtle">
+            <div class="row gy-4">
+
+              <div class="col-md-6">
+                <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+              </div>
+
+              <div class="col-md-6">
+                <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+              </div>
+
+              <div class="col-md-12">
+                <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+              </div>
+
+              <div class="col-md-12">
+                <textarea name="message" class="form-control" rows="4" placeholder="Message" required></textarea>
+              </div>
+              <!-- Submit Button -->
+              <div class="col-md-12 text-center">
+                <button type="submit" class="btn custom-submit-btn">Send Message</button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-color text-white pt-5">
+    <div class="container">
+      <div class="row gy-4">
+
+        <!-- Brand Section -->
+        <div class="col-md-3">
+          <h5>BUILD-ORA .</h5>
+          <p class="address"> 4th Floor Oberon Mall<br>Edappally, Kochi, Kerala 682024, India</p>
+          <p><strong>Phone:</strong> <span class="address">+91 9446579836</span></p>
+          <p><strong>Email:</strong> <span class="address">info@example.com</span></p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-icon"><i class="bi bi-twitter-x fs-5"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-facebook fs-5"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-instagram fs-5"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-linkedin fs-5"></i></a>
+          </div>
+        </div>
+
+
+        <!-- Useful Links -->
+        <div class="col-md-3">
+          <h6>Useful Links</h6>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Home</a></li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> About us</a></li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Services</a></li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Terms of service</a>
+            </li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Privacy policy</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Our Services -->
+        <div class="col-md-4">
+          <h6>Our Services</h6>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Web Design</a></li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Web Development</a>
+            </li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Product Management</a>
+            </li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Marketing</a></li>
+            <li><a href="#" class="text-white-50"><i class="bi bi-chevron-right text-info"></i> Graphic Design</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-md-2 ps-md-2">
+          <h6>Our Newsletter</h6>
+          <p class="mb-3 text-white-50">Subscribe to our newsletter and receive the latest news about our products and
+            services!</p>
+          <form class="d-flex">
+            <input type="email" class="form-control custom-input" placeholder="">
+            <button class="btn bg-info rounded-0 ">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <hr class="text-secondary mt-4">
+      <div class="text-center pb-3 small">
+        © Copyright <strong>BUILD-ORA .</strong> All Rights Reserved <br>
+        Designed by <span class="text-info">BUILD-ORA
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
